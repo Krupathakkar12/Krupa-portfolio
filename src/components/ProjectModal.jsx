@@ -59,7 +59,7 @@ export function ProjectModal({ project, onClose }) {
             </div>
 
             <div className="modal-visual">
-              <ProjectVisual type={project.mockupType} />
+              <ProjectVisual type={project.mockupType} image={project.image} alt={project.title} />
             </div>
 
             <div className="modal-columns">

@@ -469,7 +469,7 @@ function SelectedWorkCarousel({ onSelectProject }) {
             onClick={() => go(-1)}
             aria-label={`Preview ${featured[prevIdx].title}`}
           >
-            <ProjectVisual type={featured[prevIdx].mockupType} compact />
+            <ProjectVisual type={featured[prevIdx].mockupType} image={featured[prevIdx].image} alt={featured[prevIdx].title} compact />
           </button>
 
           {/* Center active card */}
@@ -484,7 +484,7 @@ function SelectedWorkCarousel({ onSelectProject }) {
                 onClick={() => onSelectProject(current)}
                 className="deck-active-click"
               >
-                <ProjectVisual type={current.mockupType} />
+                <ProjectVisual type={current.mockupType} image={current.image} alt={current.title} />
               </motion.div>
             </AnimatePresence>
           </div>
@@ -496,7 +496,7 @@ function SelectedWorkCarousel({ onSelectProject }) {
             onClick={() => go(1)}
             aria-label={`Preview ${featured[nextIdx].title}`}
           >
-            <ProjectVisual type={featured[nextIdx].mockupType} compact />
+            <ProjectVisual type={featured[nextIdx].mockupType} image={featured[nextIdx].image} alt={featured[nextIdx].title} compact />
           </button>
         </div>
 
@@ -586,7 +586,7 @@ function CaseStudiesAndArchive({ onSelectProject }) {
           transition={{ duration: 0.7, delay: 0.08 }}
           onClick={() => onSelectProject(orions)}
         >
-          <ProjectVisual type="orions" />
+          <ProjectVisual type="orions" image={orions.image} alt={orions.title} />
         </motion.div>
       </div>
 

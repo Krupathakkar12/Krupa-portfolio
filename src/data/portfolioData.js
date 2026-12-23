@@ -1,5 +1,5 @@
 export const PROFILE = {
-  brand: 'krupa.',
+  brand: 'Krupa Thakkar',
   firstName: 'Krupa',
   fullName: 'Krupa Thakkar',
   eyebrow: "HI, I'M KRUPA",
@@ -65,6 +65,7 @@ export const PROJECTS = [
     featured: true,
     accent: '#6aaae8',
     mockupType: 'clozzy',
+    image: './Asset/img/clozzy-project.png',
     github: 'https://github.com/Krupathakkar12/Smart-Wardrobe',
     summary:
       'AI-powered wardrobe management and outfit recommendation platform combining digital inventory, embeddings in Qdrant vector search, skin-tone matching, and a React + Express + Supabase stack.',
@@ -90,6 +91,7 @@ export const PROJECTS = [
     featured: true,
     accent: '#3b82f6',
     mockupType: 'orions',
+    image: './Asset/img/orions-project.png',
     summary:
       'Multi-service AI incident-diagnosis ecosystem featuring a React/SSE live Root-Cause Analysis UI, MCP server (orions-mcp), knowledge graph pipelines, and human-in-the-loop solution pattern review.',
     problem:
@@ -114,6 +116,7 @@ export const PROJECTS = [
     featured: true,
     accent: '#5ea4f0',
     mockupType: 'heatmap',
+    image: './Asset/img/reality-prediction-project.png',
     summary:
       'Interactive multi-agent Monte Carlo and Bayesian simulation backend over a causal graph that models compounding scenario probabilities and surfaces cascading risk modules.',
     problem:
@@ -138,6 +141,7 @@ export const PROJECTS = [
     featured: true,
     accent: '#7ab8ff',
     mockupType: 'eduquest',
+    image: './Asset/img/eduquest-project.png',
     summary:
       'Immersive gamified learning platform featuring interactive quiz journeys, dynamic quest progression, server-side Gemini AI study generation, and built-in interactive product wireframes.',
     problem:
@@ -187,6 +191,7 @@ export const PROJECTS = [
     featured: false,
     accent: '#6aaae8',
     mockupType: 'crewai',
+    image: './Asset/img/dual-orchestrator-project.png',
     summary:
       'Dual-orchestrator multi-agent chat platform routing tasks intelligently between a Writing Crew (3 agents), an Analysis Crew (3 agents), or a sequential 6-agent full pipeline.',
     problem:
@@ -211,6 +216,7 @@ export const PROJECTS = [
     featured: false,
     accent: '#5a9ae6',
     mockupType: 'rag',
+    image: './Asset/img/rag-chatbot-project.png',
     summary:
       'Retrieval-Augmented Generation chatbot enabling instant semantic Q&A over uploaded PDFs using LangChain, sentence-transformers embeddings, FAISS vector indexing, and OpenAI.',
     problem:
@@ -235,6 +241,7 @@ export const PROJECTS = [
     featured: false,
     accent: '#8cbbe8',
     mockupType: 'textagent',
+    image: './Asset/img/ai-text-agent-project.png',
     summary:
       'AI document analysis agent that ingests TXT and PDF files, chunks and summarizes long text, interprets key takeaways, and indexes content into ChromaDB for interactive Q&A.',
     problem:
@@ -259,6 +266,7 @@ export const PROJECTS = [
     featured: false,
     accent: '#7ab8ff',
     mockupType: 'gridguard',
+    image: './Asset/img/gridguard-project.png',
     summary:
       'End-to-end Flask web application that analyzes product descriptions, discovers matching companies, enriches contacts via Hunter.io, drafts personalized outreach via Groq, and sends from Gmail.',
     problem:
@@ -283,6 +291,7 @@ export const PROJECTS = [
     featured: false,
     accent: '#6aaae8',
     mockupType: 'logicquest',
+    image: './Asset/img/logicquest-project.png',
     summary:
       'React + TypeScript frontend paired with an Express 5 + WebSocket backend and Supabase Auth/Postgres persistence with SQL schema migrations.',
     problem:
@@ -307,6 +316,7 @@ export const PROJECTS = [
     featured: false,
     accent: '#94b8e8',
     mockupType: 'lms',
+    image: './Asset/img/lms-project.png',
     summary:
       'Distributed Learning Management System architected with Java microservices (Common, Config Server, Discovery Server, API Gateway, IAM Service), Docker infra, and a dedicated web frontend.',
     problem:
@@ -331,6 +341,7 @@ export const PROJECTS = [
     featured: false,
     accent: '#5a9ae6',
     mockupType: 'edumarket',
+    image: './Asset/img/edumarket-project.png',
     github: 'https://github.com/Krupathakkar12/edumarket-students',
     summary:
       'Multi-user educational marketplace letting students browse curated learning resources with React/TypeScript UI, role-based Node.js/Express REST APIs, and PostgreSQL/Supabase.',
@@ -356,6 +367,7 @@ export const PROJECTS = [
     featured: false,
     accent: '#a3c8f5',
     mockupType: 'parking',
+    image: './Asset/img/parking-project.png',
     github: 'https://github.com/Krupathakkar12/smart-parking-software',
     summary:
       'Real-time parking slot tracking and allocation system engineered in Python using core Data Structures, Algorithms, and OOP-based entry/exit architecture.',

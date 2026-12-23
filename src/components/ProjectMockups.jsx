@@ -98,7 +98,17 @@ export function BrowserFrame({ url, children, compact = false }) {
   );
 }
 
-export function ProjectVisual({ type, compact = false }) {
+export function ProjectVisual({ type, image, alt, compact = false }) {
+  if (image) {
+    return (
+      <BrowserFrame url={alt ? `${alt.toLowerCase().replace(/\s+/g, '-')}.app` : 'project.preview'} compact={compact}>
+        <div className="mock mock-photo mock-project-photo">
+          <img src={image} alt={alt || 'Project screenshot'} loading="lazy" />
+        </div>
+      </BrowserFrame>
+    );
+  }
+
   switch (type) {
     case 'clozzy':
       return (

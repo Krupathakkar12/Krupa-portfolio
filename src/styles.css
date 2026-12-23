@@ -1205,6 +1205,13 @@ button {
   margin-bottom: 48px;
 }
 
+.mock-project-photo img {
+ height: 100%;
+ object-fit: cover;
+ object-position: top center;
+ margin-bottom: 0;
+}
+
 .mock-photo-overlay {
   position: absolute;
   inset: auto 0 0 0;
