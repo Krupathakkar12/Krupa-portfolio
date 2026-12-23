@@ -18,7 +18,7 @@ export const PROFILE = {
   github: 'https://github.com/Krupathakkar12',
   website: 'https://krupa-s.vercel.app',
   resumePath: './Asset/cv/Krupa_Thakkar_Resume.pdf',
-  portraitCutout: './Asset/img/krupa-portrait-cutout.png',
+  portraitCutout: './Asset/img/krupa-portrait-updated.png',
   bhuDrishtiPhoto: './Asset/img/bhu-drishti-prototype-clean.jpg',
 };
 
